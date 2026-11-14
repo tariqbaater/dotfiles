@@ -165,7 +165,7 @@ alt-shift-l = ['join-with right']
 
 # Use  osascript -e 'id of app "kitty"' to get app-id
 [[on-window-detected]]
-if.app-id = 'company.thebrowser.Browser'
+if.app-id = 'company.thebrowser.dia'
 run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
