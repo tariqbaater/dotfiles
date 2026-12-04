@@ -12,3 +12,4 @@
 .env
 config.json
 
+/nvim/.config/nvim/lazy-lock.json
